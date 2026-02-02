@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    background: #f2f4f8;
+}
+
+.card {
+    background: white;
+    width: 400px;
+    margin: 60px auto;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.wide {
+    width: 85%;
+}
+
+input, select, button {
+    width: 95%;
+    padding: 10px;
+    margin: 5px;
+}
+
+button, .btn {
+    background: #4a6cf7;
+    color: white;
+    border: none;
+    padding: 10px;
+    text-decoration: none;
+    display: block;
+}
+
+.logout {
+    background: #e74c3c;
+}
+
+table {
+    width: 100%;
+}
